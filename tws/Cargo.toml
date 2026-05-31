@@ -4,5 +4,4 @@ members = [
     "tws-backend",
     "tws-contract",
     "tws-impl",
-    "tws-worker",
 ]
